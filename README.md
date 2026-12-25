@@ -22,4 +22,4 @@ This project uses Artificial Intelligence and Machine Learning to detect intrusi
 2. Run: python intrusion_detection.py
 
 ## Author
-Miracle Osazuwa
+Nícholas Osazuwa Okunwe
